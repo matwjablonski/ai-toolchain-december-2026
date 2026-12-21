@@ -1,0 +1,3 @@
+requestId=tf-207 client=dashboard email=anna@example.test userId=user-047 apiKey=DEMO_ONLY_447
+requestId=tf-207 GET /api/tasks?status=COMPLETED
+requestId=tf-207 HTTP 400 invalid status, allowed TODO, IN_PROGRESS, DONE

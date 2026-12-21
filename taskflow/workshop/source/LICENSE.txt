@@ -1,0 +1,3 @@
+Licencja demonstracyjna Task Labels 1.0
+Copyright 2026 Zespół Demo
+W ramach ćwiczenia można kopiować i zmieniać ten fragment pod warunkiem dołączenia całego tekstu tej licencji, nazwy komponentu, autora i ścieżki źródłowej do informacji o komponentach zewnętrznych.

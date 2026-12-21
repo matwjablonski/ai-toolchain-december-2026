@@ -1,0 +1,13 @@
+name: taskflow-toolchain
+
+services:
+  taskflow:
+    build: .
+    image: taskflow:toolchain-workshop
+    ports:
+      - "8080:8080"
+    volumes:
+      - taskflow-data:/app/data
+
+volumes:
+  taskflow-data:
